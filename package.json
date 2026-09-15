@@ -1,0 +1,54 @@
+{
+  "name": "@damisile_ayoola/releasenote-studio",
+  "version": "1.0.0",
+  "description": "Automated Git log analyzer & product release note generator with smart categorization, embeddable in-app 'What's New' widget, and interactive Web Studio.",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "releasenote-studio": "./bin/releasenote-studio.js",
+    "rn-studio": "./bin/releasenote-studio.js"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "public/",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "start": "node bin/releasenote-studio.js --ui",
+    "generate": "node bin/releasenote-studio.js",
+    "test": "node --test test/test-releasenote.js"
+  },
+  "keywords": [
+    "changelog",
+    "release-notes",
+    "git",
+    "conventional-commits",
+    "widget",
+    "developer-tools",
+    "automation",
+    "markdown",
+    "rss",
+    "saas"
+  ],
+  "author": "Ayoola Damisile",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ayoola-tech2024/releasenote-studio.git"
+  },
+  "homepage": "https://github.com/Ayoola-tech2024/releasenote-studio#readme",
+  "bugs": {
+    "url": "https://github.com/Ayoola-tech2024/releasenote-studio/issues"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "commander": "^13.1.0",
+    "express": "^4.21.2",
+    "picocolors": "^1.1.1"
+  }
+}
