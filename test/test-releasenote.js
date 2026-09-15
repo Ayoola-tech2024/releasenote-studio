@@ -76,7 +76,7 @@ test('ReleaseNote Studio — Complete E2E Integration Suite', async (t) => {
 
     assert.ok(summary.includes('v1.2.0'));
     assert.ok(summary.includes('2 new features'));
-    assert.ok(summary.includes('1 bug fix'));
+    assert.ok(summary.includes('quality & stability improvement'));
     assert.ok(summary.includes('Ayoola Damisile'));
   });
 

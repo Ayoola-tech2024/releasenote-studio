@@ -158,6 +158,8 @@ export function parseCommit(commit) {
   };
 }
 
+import { isUserFacingCommit } from './humanizer.js';
+
 /**
  * Categorizes a list of commits and groups them by section.
  */
@@ -167,8 +169,12 @@ export function categorizeCommits(commits = [], { includeMaintenance = true, inc
   const groups = {};
 
   for (const item of parsed) {
-    // Filter noise if requested
+    // Filter noise & internal non-user-facing commits if requested
     if (!includeNoise) {
+      if (!isUserFacingCommit(item)) {
+        continue;
+      }
+
       const lower = item.cleanDescription.toLowerCase();
       if (
         lower.startsWith('merge branch') ||

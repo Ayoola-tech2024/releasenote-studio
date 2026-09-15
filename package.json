@@ -1,6 +1,6 @@
 {
   "name": "@damisile_ayoola/releasenote-studio",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Automated Git log analyzer & product release note generator with smart categorization, embeddable in-app 'What's New' widget, and interactive Web Studio.",
   "type": "module",
   "main": "src/index.js",

@@ -13,13 +13,13 @@
 
 ---
 
-## The Problem
+## 🎯 Why Use ReleaseNote Studio? (3 Real-World Use Cases)
 
-Developers write conventional or messy Git commit messages (`fix(auth): handle null token check`, `feat(billing): add paystack webhook`, `chore: bump deps`). However, your **customers, product managers, and users** need clean, categorized, and visually polished Release Notes.
-
-Writing changelogs manually is tedious, prone to omissions, and delays product shipping.
-
-**ReleaseNote Studio automates this entirely.**
+| Use Case | Who It's For | How It Works |
+|---|---|---|
+| **1. In-App "What's New" Widget** | **SaaS Users & Shoppers** | Drop the generated HTML/JS widget into your website. Users see a glowing **"✨ What's New"** badge with a modal popup explaining new features when they log in. |
+| **2. GitHub Releases & `CHANGELOG.md`** | **Developers & Open-Source** | Instant formatted Markdown with commit hash links, closed issue references (`#42`), and contributor credits. |
+| **3. Customer Update Emails & Blogs** | **Marketing & Growth** | Auto-generates an executive summary and top bullet points ready to paste into Mailchimp, Substack, or Intercom newsletters. |
 
 ---
 
@@ -28,7 +28,8 @@ Writing changelogs manually is tedious, prone to omissions, and delays product s
 | Feature | Description |
 |---------|-------------|
 | **⚡ Conventional Commits Parser** | Auto-detects `feat`, `fix`, `perf`, `security`, `docs`, and breaking changes (`!:`) |
-| **🧠 Jargon Humanizer** | Replaces dev shortcuts (`auth` → `Authentication`, `ui` → `User Interface`) with polished prose |
+| **🧹 Smart Noise Filter** | Automatically strips internal dev chores, memory syncs, and messy commit shorthand |
+| **🧠 Jargon Humanizer** | Replaces dev shortcuts (`auth` → `Authentication`, `ui` → `User Interface`, `pwa` → `Mobile App & PWA`) |
 | **✨ In-App SaaS Widget** | Generate a drop-in HTML/JS "What's New" modal with an unread version badge |
 | **📄 Multi-Format Export** | Export to **Markdown** (`CHANGELOG.md`), **HTML Widget**, **JSON API**, and **RSS Feed** |
 | **🖥️ Interactive Visual Studio** | Live browser UI on `localhost:4200` to preview, edit, and simulate in-app popups |
