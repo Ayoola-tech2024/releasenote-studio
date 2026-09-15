@@ -5,8 +5,8 @@
   "type": "module",
   "main": "src/index.js",
   "bin": {
-    "releasenote-studio": "./bin/releasenote-studio.js",
-    "rn-studio": "./bin/releasenote-studio.js"
+    "releasenote-studio": "bin/releasenote-studio.js",
+    "rn-studio": "bin/releasenote-studio.js"
   },
   "files": [
     "bin/",
